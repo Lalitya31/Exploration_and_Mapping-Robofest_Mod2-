@@ -1,0 +1,23 @@
+*** WALL-BASED EXPLORATION (Grid) Simulator ***
+
+Start: (1,1)  Goal: (5,9)
+
+Distance map (INF represented as XX):
+ XX XX XX XX XX XX XX XX XX XX XX
+ XX  12  11  10   9   8   7   6   5   4  XX
+ XX  XX  XX  11  XX  13  XX  13  XX   3  XX
+ XX  16  XX  10  XX  12  XX   2  XX   2  XX
+ XX   1   2   9   8   7   6   1   0   1  XX
+ XX   0  XX  XX  XX  XX  XX  XX  XX   2  XX
+ XX XX XX XX XX XX XX XX XX XX XX
+
+A* path found with 12 cells.
+
+Grid ('.' free, '#' wall, 'S' start, 'G' goal, 'o' path):
+###########
+#Sooooo...#
+#.#.##.#.#.#
+#.#..#.#.#.#
+#ooooo#o#Go#
+#......###.#
+###########

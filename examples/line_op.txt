@@ -1,0 +1,21 @@
+*** LINE-BASED EXPLORATION (Left-hand rule) Simulator ***
+
+Line Explorer - Move Log (7): L R L S R R L 
+
+Graph (node -> [node:move]):
+Start -> (J1:L) 
+J1 -> (J2:R) 
+J2 -> (J3:L) 
+J3 -> (J4:S) 
+J4 -> (J5:R) 
+J5 -> (J6:R) 
+J6 -> (J7:L) 
+
+Simple ASCII Graph (linear):
+Start --[L]--> J1
+J1 --[R]--> J2
+J2 --[L]--> J3
+J3 --[S]--> J4
+J4 --[R]--> J5
+J5 --[R]--> J6
+J6 --[L]--> J7
